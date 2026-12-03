@@ -8,6 +8,8 @@ set logo = "https://shared.fastly.steamstatic.com/community_assets/images/apps/1
 set banner = "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1144200/a10f8fa7840976fd8a54749100dd6e28ba98778a/library_hero.jpg"
 set merch = "https://eu.merch.voidinteractive.net/"
 
+set native-winmm-first = true
+
 @v1.4.3
 set max-size = 94557754670
 set size = 51911834072

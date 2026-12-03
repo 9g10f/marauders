@@ -7,6 +7,8 @@ set steam-app-id = "239030"
 set logo = "https://shared.fastly.steamstatic.com/community_assets/images/apps/239030/102e22fc7e0689cb5a9d8cfdd5a6725d571d1a0f.jpg"
 set banner = "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239030/library_hero.jpg"
 
+set native-winmm-first = true
+
 @v1.4.11
 set max-size = 362827806
 set size = 181413903

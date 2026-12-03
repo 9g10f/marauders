@@ -8,6 +8,8 @@ set logo = "https://shared.fastly.steamstatic.com/community_assets/images/apps/2
 set banner = "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2406770/4591436a8e8c8f72314bc900e6e1da4cbd641e66/library_hero.jpg"
 set donate = "https://www.patreon.com/ReissadStudio"
 
+set native-winmm-first = true
+
 @v0.8.7.3
 set max-size = 115937140708
 set size = 60123282992

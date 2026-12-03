@@ -8,6 +8,8 @@ set logo = "https://shared.fastly.steamstatic.com/community_assets/images/apps/5
 set banner = "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/508440/library_hero.jpg"
 set merch = "https://landfall.se/merch"
 
+set native-winmm-first = true
+
 @v1.0.7
 set max-size = 6735590384
 set size = 4951955460

@@ -8,6 +8,8 @@ set logo = "https://shared.fastly.steamstatic.com/community_assets/images/apps/9
 set banner = "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/945360/library_hero.jpg"
 set merch = "https://www.fangamer.com/collections/among-us"
 
+set native-winmm-first = true
+
 @v19.0.0
 set max-size = 1891723344
 set size = 1161579460

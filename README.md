@@ -39,7 +39,7 @@ marauders start --port <port> --s-path <path-to-s-directory> --log-file <path-to
 That way you can continue using your shell after starting `marauders` and later check the logs in your `log-file`.
 
 ## How to make install scripts
-The script file's name is it's id, it doesn't need to be a number, nothing will break if it's id is a text, but that's the standard. In the script itself you have 6 very simple commands: `set`, `download`, `unzip`, `rm`, `rsynca` and `mv`. You can use comments by starting the line with `#`.
+The script file's name is it's id, it doesn't need to be a number, nothing will break if it's id is a text, but that's the standard. In the script itself you have 6 very simple commands: `set`, `download`, `unzip`, `rm`, `rsynca` and `mv`. All of the local commands support glob. You can also add comments to your script by starting a line with `#`.
 
 ### set
 You use `set` to define script variables. You can define a variable like this:
